@@ -4,6 +4,11 @@ if (global.iniciar)
 	var _move = lerp(y, mouse_y, 0.3);
 	y = _move;
 }
+	// Caso o jogo terminou
+	else
+	{
+		sprite_index = spr_player;
+	}
 
 #region Bounds
 
