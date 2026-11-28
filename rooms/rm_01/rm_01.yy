@@ -17,8 +17,8 @@
   ],
   "name":"rm_01",
   "parent":{
-    "name":"ComuJam",
-    "path":"ComuJam.yyp",
+    "name":"Rooms",
+    "path":"folders/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{
