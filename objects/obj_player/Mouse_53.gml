@@ -6,5 +6,8 @@ if not (global.iniciar)
 
 	// Mudando a sprite do player
 	sprite_index = spr_player_movendo;
+	
+	// Criando o spawner]
+	instance_create_layer(0, 0, "Enemies", obj_spawner);
 }
 	
