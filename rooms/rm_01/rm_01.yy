@@ -20,8 +20,8 @@
   ],
   "name":"rm_01",
   "parent":{
-    "name":"Rooms",
-    "path":"folders/Rooms.yy",
+    "name":"Fases",
+    "path":"folders/Rooms/Fases.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

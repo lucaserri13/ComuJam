@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Obstáculos",
-    "path":"folders/Objects/Obstáculos.yy",
+    "path":"folders/Objects/Gameplay/Obstáculos.yy",
   },
   "parentObjectId":null,
   "persistent":false,

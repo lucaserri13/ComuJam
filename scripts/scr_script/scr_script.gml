@@ -12,3 +12,10 @@ global.pontos = 0;
 
 // Variável para tempo de spawn
 global.tempo_spawn = 0;
+
+// Variável para intro
+global.intro = true;
+
+// Variável para léveis
+global.level = 0;
+
