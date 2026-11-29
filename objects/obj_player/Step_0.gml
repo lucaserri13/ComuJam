@@ -1,7 +1,17 @@
 // Fazendo o player ir para a direita após terminar o level
-if (global.terminar and not instance_exists(obj_robo))
+if (global.terminar and not instance_exists(obj_robo) and not instance_exists(obj_obstaculo))
 {
 	hspeed = 12;
+	
+	// Indo para o próximo level
+	if x >= room_width + 60
+	{
+		global.terminar = 0;
+		global.iniciar = 0;
+		if not (room == rm_03)
+		room_goto_next();
+	}
+	
 	exit;
 }
 

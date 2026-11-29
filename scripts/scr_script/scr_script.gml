@@ -11,4 +11,4 @@ global.terminar = 0;
 global.pontos = 0;
 
 // Variável para tempo de spawn
-global.tempo_spawn = 40;
+global.tempo_spawn = 0;
