@@ -10,3 +10,6 @@ alarm[0] = _tempo;
 
 // Dando pontos para o player
 global.pontos++;
+
+// Dando pontos temporários para o player
+global.pontostemporarios++;

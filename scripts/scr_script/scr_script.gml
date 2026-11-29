@@ -10,6 +10,12 @@ global.terminar = 0;
 // Variável para pontos
 global.pontos = 0;
 
+// Variável para pontos temporários
+global.pontostemporarios = 0;
+
+// Variável para robôs spawnados
+global.robosspawnados = 0;
+
 // Variável para tempo de spawn
 global.tempo_spawn = 0;
 

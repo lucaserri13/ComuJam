@@ -8,7 +8,6 @@ if (global.terminar and not instance_exists(obj_robo) and not instance_exists(ob
 	{
 		global.terminar = 0;
 		global.iniciar = 0;
-		global.level++;
 		room_goto(rm_results);
 	}
 	

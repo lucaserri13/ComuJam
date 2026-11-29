@@ -36,10 +36,25 @@ switch (funcao) {
 			
 	// Prosseguir com o jogo
 	case 4:
-	
+		
+		global.level++;
 		if (global.level = 1) room_goto(rm_02)
 		else if (global.level = 2) room_goto(rm_03)
 		else if (global.level = 3) room_goto(rm_end)
 		
+		global.pontostemporarios = 0;
+		global.robosspawnados = 0;
+		
+	// Reiniciar a room
+	case 5:
+	
+		if (global.level = 0) room_goto(rm_01)
+		else if (global.level = 1) room_goto(rm_02)
+		else if (global.level = 2) room_goto(rm_03)
+		
+		global.pontos = global.pontos - global.pontostemporarios;
+		global.pontostemporarios = 0;
+		global.robosspawnados = 0;
+	
     break;
 }

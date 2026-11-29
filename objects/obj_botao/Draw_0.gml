@@ -62,6 +62,13 @@ draw_self();
 			draw_text(x, y, "PROSSEGUIR");
 		
 		break;
+		
+		// Reiniciar o level
+		case 5:
+		
+			draw_text(x, y, "REINICIAR");
+		
+		break;
 				
 		}
 	
