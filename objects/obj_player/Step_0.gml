@@ -44,3 +44,6 @@ if (vida <= 0)
 	global.iniciar = 0;
 	room_goto(rm_game_over);
 }
+
+if not (dano)
+sprite_index = spr_player_machuado;

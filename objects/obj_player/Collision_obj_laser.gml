@@ -5,5 +5,9 @@ vida--;
 dano = false;
 image_alpha = 0.5;
 
+sprite_index = spr_player_machuado;
+
 // Alarme de I-frame
 alarm[1] = 45;
+
+audio_play_sound(snd_hurt, 1, 0)

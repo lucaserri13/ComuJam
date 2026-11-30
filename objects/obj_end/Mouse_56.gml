@@ -11,6 +11,7 @@ if (avanca < 7) avanca++
 		global.level = 0;
 		global.robostotais = 0;
 		room_goto(rm_menu);
+		audio_stop_all()
 	}
 	
 	
