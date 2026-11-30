@@ -13,3 +13,5 @@ global.pontos++;
 
 // Dando pontos temporários para o player
 global.pontostemporarios++;
+
+

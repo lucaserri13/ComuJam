@@ -4,7 +4,7 @@ draw_self();
 #region Formatando texto
 
 	// Fonte
-	draw_set_font(fnt_font);
+	draw_set_font(fnt_fonte);
 	
 	// Alinhamento horizontal
 	draw_set_halign(fa_center);

@@ -33,6 +33,7 @@ switch (funcao) {
 		if (window_get_fullscreen())
 		window_set_fullscreen(false);
 			else window_set_fullscreen(true);
+	 break;
 			
 	// Prosseguir com o jogo
 	case 4:
@@ -45,6 +46,8 @@ switch (funcao) {
 		global.pontostemporarios = 0;
 		global.robosspawnados = 0;
 		
+	 break;
+		
 	// Reiniciar a room
 	case 5:
 	
@@ -53,6 +56,7 @@ switch (funcao) {
 		else if (global.level = 2) room_goto(rm_03)
 		
 		global.pontos = global.pontos - global.pontostemporarios;
+		global.robostotais = global.robostotais - global.pontostemporarios;
 		global.pontostemporarios = 0;
 		global.robosspawnados = 0;
 	

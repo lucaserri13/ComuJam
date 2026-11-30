@@ -3,7 +3,7 @@
 	#region Formatando texto
 
 		// Fonte
-		draw_set_font(fnt_font);
+		draw_set_font(fnt_fonte);
 	
 		// Alinhamento horizontal
 		draw_set_halign(fa_left);
@@ -21,6 +21,10 @@
 	
 	// Desenhando o tempo
 	draw_text(30, 60, "Tempo: " + string(time));
+	
+	// Desenhando vida
+	draw_text(30, 90, "Vida: " + string(obj_player.vida) + " / 3") 
+	
 
 	#region Resetando formatação
 

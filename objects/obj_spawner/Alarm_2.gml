@@ -1,4 +1,4 @@
-/// @description Obstáculos
+/// @description Laser
 
 // Saindo caso a fase já terminou
 if (global.terminar) exit;

@@ -1,5 +1,5 @@
 // Fazendo o player ir para a direita após terminar o level
-if (global.terminar and not instance_exists(obj_robo) and not instance_exists(obj_obstaculo))
+if (global.terminar and not instance_exists(obj_robo) and not instance_exists(obj_obstaculo) and not instance_exists(obj_veneno) and not instance_exists(obj_laser))
 {
 	hspeed = 12;
 	
@@ -36,3 +36,11 @@ if (global.iniciar)
 	y = room_height - _dist;
 	
 #endregion
+
+// Morrendo
+if (vida <= 0)
+{
+	global.terminar = 0;
+	global.iniciar = 0;
+	room_goto(rm_game_over);
+}
