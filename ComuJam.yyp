@@ -101,6 +101,7 @@
     {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
     {"id":{"name":"spr_robo","path":"sprites/spr_robo/spr_robo.yy",},},
     {"id":{"name":"spr_veneno","path":"sprites/spr_veneno/spr_veneno.yy",},},
+    {"id":{"name":"Sprite18","path":"sprites/Sprite18/Sprite18.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
