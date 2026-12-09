@@ -1,3 +1,7 @@
+if global.saindo exit;
+
+audio_play_sound(snd_botao_clique, 1, 0, 1, 0, random_range(0.9, 1.1))
+
 // Dando funções para os botões
 switch (funcao) {
 	
@@ -15,7 +19,9 @@ switch (funcao) {
 	// Sair
 	case 1:
 	
-		game_end();
+		layer_sequence_create("Fadeout", 672, 256, seq_fadeout_rapido)
+		global.saindo = 1
+		alarm[0] = 60
 		
     break;
 	
@@ -56,7 +62,7 @@ switch (funcao) {
 		else if (global.level = 2) room_goto(rm_03)
 		
 		global.pontos = global.pontos - global.pontostemporarios;
-		global.robostotais = global.robostotais - global.pontostemporarios;
+		global.robostotais = global.robostotais - global.robosspawnados;
 		global.pontostemporarios = 0;
 		global.robosspawnados = 0;
 	

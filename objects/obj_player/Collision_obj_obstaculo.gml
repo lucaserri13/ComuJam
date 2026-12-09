@@ -10,4 +10,9 @@ sprite_index = spr_player_machuado;
 // Alarme de I-frame
 alarm[1] = 45;
 
-audio_play_sound(snd_hurt, 1, 0)
+audio_play_sound(snd_hurt, 1, 0, 1, 0, random_range(0.8, 1.1))
+
+instance_create_layer(640, 288, "Player", obj_hit)
+
+
+

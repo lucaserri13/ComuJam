@@ -10,6 +10,7 @@ if (avanca < 7) avanca++
 		global.robosspawnados = 0;
 		global.level = 0;
 		global.robostotais = 0;
+		global.tutorial = 0;
 		room_goto(rm_menu);
 		audio_stop_all()
 	}

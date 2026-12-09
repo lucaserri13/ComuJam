@@ -17,6 +17,9 @@ draw_text_transformed(640, 64, "FASE CONCLUÍDA!", 3, 3, 0);
 draw_text(640, 130, "Robôs destruídos: " + string(global.pontostemporarios) + " / " + string(global.robosspawnados));
 draw_text(640, 160, "Pontuação: " + string(global.pontos));
 
+var _taxa = round((global.pontostemporarios / global.robosspawnados) * 100)
+draw_text(640, 190, "Grau de destruição: " + string(_taxa) + "%");
+
 #region Formatação de texto
 
 	// fonte
@@ -32,6 +35,8 @@ draw_text(640, 160, "Pontuação: " + string(global.pontos));
 var _texto = "banana";
 var _percent = (global.pontostemporarios / global.robosspawnados) * 100;
 
+
+	
 // Texto para nível 1
 if (global.level = 0)
 {
@@ -80,7 +85,21 @@ else if (global.level = 2)
 	_texto = "..."
 }
 
-draw_text(640, 220, _texto);
+var _desapontamento = round(global.total)
+
+draw_text_transformed(1160, 80, "Grau de\n desapontamento:", 1.5, 1.5, 0);
+
+draw_healthbar(1134, 128, 1198, 448, _desapontamento, c_black, c_lime, c_red, 3, true, true)
+	
+draw_text_transformed_colour(1170, 256, string(_desapontamento) + "%", 1.5, 1.5, 0, c_white, c_white, c_white, c_white, 1);
+	
+var _bar = 80
+	
+draw_line_colour(1134, 448 - _bar, 1198, 448 - _bar, c_white, c_white)
+draw_line_colour(1134, 448 - (_bar*2), 1198, 448 - (_bar*2), c_white, c_white)
+draw_line_colour(1134, 448 - (_bar*3), 1198, 448 - (_bar*3), c_white, c_white)
+
+draw_text(640, 240, _texto);
 
 
 #region Resetando formatação

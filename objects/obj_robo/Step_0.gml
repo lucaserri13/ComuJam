@@ -2,8 +2,6 @@
 if (x <= -64)
 instance_destroy(self);
 
-// Saindo dos espinhos case spawne dentro de um obstáculo
-if place_meeting(x, y, obj_obstaculo)
-{
-	x += 32
-}
+if not (place_meeting(x, y, obj_obstaculo) or place_meeting(x, y, obj_veneno)) exit;
+
+x += 150

@@ -33,6 +33,9 @@ randomise();
 	// Variável para pontos totais
 	global.total = (global.pontos / global.robostotais) * 100;
 	
+	global.saindo = 0
+	
+	global.tutorial = 1
 	
 #endregion
 

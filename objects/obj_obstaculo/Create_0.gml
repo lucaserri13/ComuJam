@@ -2,9 +2,9 @@
 if (posicao = "cima")
 {
 	image_yscale = -1;
-	y = choose(320, 399)
+	y = choose(256, 320)
 }
-	else y = choose(288, 384);
+	else y = choose(256, 320);
 	
 // Indo na direção do player
 hspeed = -14;

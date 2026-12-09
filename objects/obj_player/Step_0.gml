@@ -1,7 +1,19 @@
 // Fazendo o player ir para a direita após terminar o level
 if (global.terminar and not instance_exists(obj_robo) and not instance_exists(obj_obstaculo) and not instance_exists(obj_veneno) and not instance_exists(obj_laser))
 {
+	
+	layer_sequence_create("Fadeout", 640, 288, seq_fadeout)
+	
+	audio_master_gain(audio)
+	
+	if audio > 0	
+	audio -= 0.02
+	
 	hspeed = 12;
+	sprite_index = spr_player_atacando
+	
+	//if not instance_exists(seq_fadeout)
+	//instance_create_depth(640, 288, depth - 1, seq_fadeout)
 	
 	// Indo para o próximo level
 	if x >= room_width + 60
